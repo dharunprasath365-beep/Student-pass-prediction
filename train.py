@@ -1,6 +1,6 @@
 import pandas as pd
 from sklearn.model_selection import train_test_split
-from sklearn.tree import DecisionTreeClassifier
+from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
 import joblib
 data =pd.read_csv("dataset/student.csv")
@@ -45,10 +45,9 @@ print(Y_train)
 print("\nTesting Target:")
 print(Y_test)
 
-# Create the Decision Tree Classifier model
+# Create the Random Forest Classifier model
 
-model = DecisionTreeClassifier(random_state = 42)
-
+model = RandomForestClassifier()
 # Train the model
 
 model.fit(X_train,Y_train)
